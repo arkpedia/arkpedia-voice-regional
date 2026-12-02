@@ -1,8 +1,8 @@
 {
   "sourceRepository": "https://github.com/ArknightsAssets/ArknightsAssets2",
   "sourceBranch": "voice",
-  "sourceCommit": "c57e3fb507ca6e8614d2afbcbc189665e41ff0a4",
-  "importedOn": "2026-11-17",
+  "sourceCommit": "0c7175b496c99e90ed24fd4f8ac6a6d783d6053f",
+  "importedOn": "2026-12-02",
   "path": "assets/dyn/audio/sound_beta_2/voice_custom",
   "language": "Regional and alternate",
   "legacySourceRepository": "https://github.com/PseudoMon/arknights-audio",
@@ -10,8 +10,8 @@
   "supplementalSource": {
     "sourceRepository": "https://github.com/PuppiizSunniiz/Arknight-voices",
     "sourceBranch": "main",
-    "sourceCommit": "355aa93c16c501e1a4852eba46ff9f01b8e7c9d0",
-    "importedOn": "2026-11-17",
+    "sourceCommit": "486e2a25e5765620ae54b700b3f841c2eeddd1a3",
+    "importedOn": "2026-12-02",
     "path": "voice_custom",
     "policy": "Additional MP3 releases absent from the primary mirror"
   }
