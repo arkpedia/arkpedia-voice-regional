@@ -1,38 +1,23 @@
 name: Validate voice changes
+
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
   pull_request:
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+
 permissions:
   contents: read
+
 concurrency:
   group: voice-check-${{ github.ref }}
   cancel-in-progress: true
+
 jobs:
   validate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          fetch-depth: 1
-          filter: blob:none
-          sparse-checkout: |
-            .github
-            scripts
-      - uses: actions/setup-python@v7
-        with:
-          python-version: '3.12'
-
-      - name: Test voice sync precedence
-        run: python -m unittest discover -s scripts -p 'test_*.py'
-      - name: Install FFmpeg
-        run: |
-          sudo apt-get update
-          sudo apt-get install --yes ffmpeg
-      - name: Validate changed audio
-        env:
-          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
-        run: |
-          git fetch --filter=blob:none --depth=1 origin "$BASE"
-          python scripts/validate_voice_changes.py --base "$BASE"
+    uses: arkpedia/.github/.github/workflows/voice-check.yml@main
