@@ -1,8 +1,8 @@
 {
   "sourceRepository": "https://github.com/ArknightsAssets/ArknightsAssets2",
   "sourceBranch": "voice",
-  "sourceCommit": "0c7175b496c99e90ed24fd4f8ac6a6d783d6053f",
-  "importedOn": "2026-12-02",
+  "sourceCommit": "ae171877606eaae14aca2f918e5f60b95333a593",
+  "importedOn": "2026-12-10",
   "path": "assets/dyn/audio/sound_beta_2/voice_custom",
   "language": "Regional and alternate",
   "legacySourceRepository": "https://github.com/PseudoMon/arknights-audio",
