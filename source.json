@@ -10,8 +10,8 @@
   "supplementalSource": {
     "sourceRepository": "https://github.com/PuppiizSunniiz/Arknight-voices",
     "sourceBranch": "main",
-    "sourceCommit": "486e2a25e5765620ae54b700b3f841c2eeddd1a3",
-    "importedOn": "2026-12-02",
+    "sourceCommit": "999e498d71a0b0178ce36aa61a6f53eb111e9ab0",
+    "importedOn": "2026-12-17",
     "path": "voice_custom",
     "policy": "Additional MP3 releases absent from the primary mirror"
   }
